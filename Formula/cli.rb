@@ -1,25 +1,25 @@
 class Cli < Formula
   desc "CLI tool for Hotdata.dev"
   homepage "https://www.hotdata.dev"
-  version "0.48.1"
+  version "0.49.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hotdata-dev/hotdata-cli/releases/download/v0.48.1/hotdata-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "d9fc7ab08fdebe407f45086195173449bddd1d16f4a744af40fcc50698e27f5b"
+      url "https://github.com/hotdata-dev/hotdata-cli/releases/download/v0.49.0/hotdata-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "9fb79430e687e883dcd9849b8602267bcdd91ac29e31c6218f10e500c0e0ba8f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hotdata-dev/hotdata-cli/releases/download/v0.48.1/hotdata-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "91e91dbb0492f15b9d9238451cde94b8f2d391969d44f5f36680a192eddc3235"
+      url "https://github.com/hotdata-dev/hotdata-cli/releases/download/v0.49.0/hotdata-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "28c143e9594fc05cd02df0c1feeeaef7bdb64538b1426d889e82993c1703e6b0"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hotdata-dev/hotdata-cli/releases/download/v0.48.1/hotdata-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "3e5c7bd5dabcdd263f46065601a21d605ff83feed533c638d362c49fd2cb84ab"
+      url "https://github.com/hotdata-dev/hotdata-cli/releases/download/v0.49.0/hotdata-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b0761487c0ef20744afed59d5fce10a41a02fcdc2f92634590ca14b3631df37a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hotdata-dev/hotdata-cli/releases/download/v0.48.1/hotdata-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "2d089a98924d91de5991476d68dd999e75d7ffbbb4f404cb7e49c600314f4ec1"
+      url "https://github.com/hotdata-dev/hotdata-cli/releases/download/v0.49.0/hotdata-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "174180ed1539c76127ffaca00bdb0bf7d068af8b8d13ce41f9d47ceb9336dc02"
     end
   end
 
